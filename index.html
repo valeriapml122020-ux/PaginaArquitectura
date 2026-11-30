@@ -1,0 +1,2089 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitectura de Computadoras - Unidad 1</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- MENÚ -->
+    <header>
+        <nav>
+            <div class="logo"> Arquitectura de Computadoras</div>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#unidades">Unidades</a></li>
+                <li><a href="#unidad1">Unidad 1</a></li>
+                <li><a href="#unidad2">Unidad 2</a></li>
+                <li><a href="#unidad3">Unidad 3</a></li>
+                <li><a href="#unidad4">Unidad 4</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- INICIO -->
+    <section id="inicio" class="portada">
+
+        <div class="contenido-portada">
+
+            <p class="unidad"> Instituto Tecnológico de Saltillo </p>
+
+            <h1>ARQUITECTURA DE COMPUTADORAS</h1>
+
+            <p>
+                Conoce los principales modelos de arquitectura de computadoras,
+                sus componentes, y otro tipo de informacion conforme van pasando las unidades.
+                Pagina web para el proyecto de la materia Arquitectura de Computadoras.                
+            </p>
+
+            <a href="#unidades" class="boton">
+                Comenzar
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCCIÓN -->
+    <section class="seccion">
+
+        <h2>📚 Introducción</h2>
+
+        <p>
+            La arquitectura de computadoras estudia la forma en que se organizan
+            y funcionan los diferentes componentes de una computadora.
+            Comprender su arquitectura permite conocer cómo se procesan,
+            almacenan y transmiten los datos dentro de un sistema.
+        </p>
+
+    </section>
+<!-- MENÚ DE UNIDADES -->
+<section id="unidades" class="seccion">
+
+    <h2>📚 Unidades</h2>
+
+    <p>
+        Selecciona una unidad para consultar sus conceptos,
+        características y ejemplos.
+    </p>
+
+    <div class="unidades">
+
+    <a href="#unidad1" class="unidad-card">
+        <span>01</span>
+        <div>
+            <h3>Unidad 1</h3>
+            <p>Modelos de arquitecturas de cómputo</p>
+        </div>
+    </a>
+
+    <a href="#unidad2" class="unidad-card">
+        <span>02</span>
+        <div>
+            <h3>Unidad 2</h3>
+            <p>Estructura y funcionamiento de la CPU</p>
+        </div>
+    </a>
+
+    <a href="#unidad3" class="unidad-card">
+        <span>03</span>
+        <div>
+            <h3>Unidad 3</h3>
+            <p>Arquitectura de computadoras</p>
+        </div>
+    </a>
+
+    <a href="#unidad4" class="unidad-card">
+        <span>04</span>
+        <div>
+            <h3>Unidad 4</h3>
+            <p>Procesamiento paralelo</p>
+        </div>
+    </a>
+
+</div>
+
+</section>
+
+
+    <!-- ARQUITECTURAS -->
+    <section id="unidad1" class="seccion">
+
+        <h2>🧠 1.1 Modelos de arquitecturas de cómputo</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <span class="icono">💻</span>
+
+                <h3>1.1.1 Arquitecturas clásicas</h3>
+
+                <p>
+                    Son modelos tradicionales utilizados para organizar los
+                    componentes principales de una computadora.
+                </p>
+
+                <h4>Características</h4>
+
+                <ul>
+                    <li>CPU encargada del procesamiento.</li>
+                    <li>Memoria para almacenar datos e instrucciones.</li>
+                    <li>Dispositivos de entrada y salida.</li>
+                    <li>Comunicación mediante buses.</li>
+                </ul>
+
+                <h4>Ejemplo</h4>
+
+                <p>
+                    La arquitectura de <strong>Von Neumann</strong>, donde
+                    datos e instrucciones se almacenan en una misma memoria.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <span class="icono">⚡</span>
+
+                <h3>1.1.2 Arquitecturas segmentadas</h3>
+
+                <p>
+                    Dividen el procesamiento de una instrucción en diferentes
+                    etapas para mejorar el rendimiento.
+                </p>
+
+                <h4>Características</h4>
+
+                <ul>
+                    <li>El procesamiento se divide en etapas.</li>
+                    <li>Permite trabajar con varias instrucciones.</li>
+                    <li>Mejora el aprovechamiento del procesador.</li>
+                </ul>
+
+                <h4>Ejemplo</h4>
+
+                <p>
+                    El <strong>pipeline</strong> utilizado en muchos
+                    procesadores modernos.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <span class="icono">🔄</span>
+
+                <h3>1.1.3 Arquitecturas de multiprocesamiento</h3>
+
+                <p>
+                    Utilizan dos o más procesadores o núcleos para realizar
+                    diferentes tareas de manera simultánea.
+                </p>
+
+                <h4>Características</h4>
+
+                <ul>
+                    <li>Permiten realizar varias tareas.</li>
+                    <li>Aumentan el rendimiento.</li>
+                    <li>Distribuyen el trabajo entre procesadores.</li>
+                </ul>
+
+                <h4>Ejemplo</h4>
+
+                <p>
+                    Un procesador <strong>multinúcleo</strong>, como un
+                    procesador de 4 u 8 núcleos.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMPONENTES -->
+    <section id="componentes" class="seccion fondo">
+
+        <h2>⚙️ 1.2 Análisis de los componentes</h2>
+
+        <p>
+            Una computadora está formada por diferentes componentes que
+            trabajan de manera conjunta para procesar información.
+        </p>
+
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <span class="icono">🧠</span>
+
+                <h3>Unidad Central de Procesamiento (CPU)</h3>
+
+                <p>
+                    Es el componente encargado de ejecutar las instrucciones
+                    de los programas y coordinar las operaciones de la
+                    computadora.
+                </p>
+
+                <h4>Ejemplo</h4>
+
+                <p>
+                    Intel Core i5 o AMD Ryzen 5.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <span class="icono">➕</span>
+
+                <h3>Unidad Aritmética Lógica (ALU)</h3>
+
+                <p>
+                    Es una parte del procesador que realiza operaciones
+                    matemáticas y lógicas.
+                </p>
+
+                <h4>Ejemplos</h4>
+
+                <p>
+                    Suma, resta, comparación y operaciones lógicas.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <span class="icono">📋</span>
+
+                <h3>Registros</h3>
+
+                <p>
+                    Son espacios de almacenamiento muy pequeños y rápidos
+                    ubicados dentro del procesador.
+                </p>
+
+                <h4>Función</h4>
+
+                <p>
+                    Guardan temporalmente datos, instrucciones y resultados.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <span class="icono">🚌</span>
+
+                <h3>Buses</h3>
+
+                <p>
+                    Son medios de comunicación que permiten transportar
+                    información entre los diferentes componentes.
+                </p>
+
+                <h4>Tipos principales</h4>
+
+                <p>
+                    Bus de datos, bus de direcciones y bus de control.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMORIA -->
+    <section id="memoria" class="seccion">
+
+        <h2>💾 1.2.2 Memoria</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <span class="icono">📦</span>
+
+                <h3>Conceptos básicos</h3>
+
+                <p>
+                    La memoria permite almacenar temporal o permanentemente
+                    datos e instrucciones necesarios para que una computadora
+                    pueda funcionar.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <span class="icono">💽</span>
+
+                <h3>Memoria principal</h3>
+
+                <p>
+                    Es la memoria utilizada directamente por el procesador
+                    para trabajar con los programas y datos que están en uso.
+                </p>
+
+                <h4>Ejemplo</h4>
+
+                <p>
+                    Memoria RAM.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <span class="icono">⚡</span>
+
+                <h3>Memoria caché</h3>
+
+                <p>
+                    Es una memoria pequeña y muy rápida que almacena datos
+                    utilizados frecuentemente por el procesador.
+                </p>
+
+                <h4>Ventaja</h4>
+
+                <p>
+                    Reduce el tiempo necesario para acceder a información.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ENTRADA Y SALIDA -->
+    <section id="entrada-salida" class="seccion fondo">
+
+        <h2>🔌 1.2.3 Manejo de la entrada/salida</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>📥 Módulos de entrada/salida</h3>
+
+                <p>
+                    Permiten la comunicación entre la computadora y los
+                    dispositivos externos.
+                </p>
+
+                <p><strong>Ejemplos:</strong> teclado, mouse, impresora y monitor.</p>
+            </div>
+
+
+            <div class="tarjeta">
+                <h3>⌨️ Entrada/salida programada</h3>
+
+                <p>
+                    El procesador controla directamente las operaciones de
+                    entrada y salida mediante instrucciones específicas.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <h3>⚠️ Entrada/salida mediante interrupciones</h3>
+
+                <p>
+                    El dispositivo envía una señal al procesador para avisar
+                    que necesita atención o que terminó una operación.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <h3>🚀 Acceso directo a memoria (DMA)</h3>
+
+                <p>
+                    Permite que algunos dispositivos transfieran datos
+                    directamente hacia o desde la memoria sin que el
+                    procesador tenga que controlar cada transferencia.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <h3>🔄 Canales y procesadores de E/S</h3>
+
+                <p>
+                    Son mecanismos especializados que ayudan a controlar
+                    operaciones de entrada y salida, reduciendo el trabajo
+                    realizado por la CPU.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BUSES -->
+    <section id="buses" class="seccion">
+
+        <h2>🚌 1.2.4 Buses</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>📊 Tipos de buses</h3>
+
+                <p>
+                    Los principales tipos son:
+                </p>
+
+                <ul>
+                    <li><strong>Bus de datos:</strong> transporta información.</li>
+                    <li><strong>Bus de direcciones:</strong> indica dónde se encuentra la información.</li>
+                    <li><strong>Bus de control:</strong> transporta señales de control.</li>
+                </ul>
+            </div>
+
+
+            <div class="tarjeta">
+                <h3>🏗️ Estructura de los buses</h3>
+
+                <p>
+                    Está formada por diferentes líneas de comunicación que
+                    permiten transportar datos, direcciones y señales de
+                    control entre los componentes.
+                </p>
+            </div>
+
+
+            <div class="tarjeta">
+                <h3>📚 Jerarquías de buses</h3>
+
+                <p>
+                    Organizan los buses en diferentes niveles dependiendo
+                    de la velocidad, capacidad y función de comunicación.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTERRUPCIONES -->
+    <section id="interrupciones" class="seccion fondo">
+
+        <h2>⚡ 1.2.5 Interrupciones</h2>
+
+        <div class="interrupcion">
+
+            <span class="icono-grande">⚡</span>
+
+            <h3>¿Qué es una interrupción?</h3>
+
+            <p>
+                Una interrupción es una señal que indica al procesador que
+                debe detener temporalmente la tarea que está realizando para
+                atender un evento que necesita atención.
+            </p>
+
+            <h3>Características</h3>
+
+            <ul>
+                <li>Permiten atender eventos importantes.</li>
+                <li>Evitan que el procesador revise constantemente los dispositivos.</li>
+                <li>Ayudan a mejorar el funcionamiento del sistema.</li>
+            </ul>
+
+            <h3>Ejemplo</h3>
+
+            <p>
+                Cuando presionamos una tecla, el teclado puede generar una
+                interrupción para avisar al procesador que se recibió una
+                entrada.
+            </p>
+
+        </div>
+
+    </section>
+
+    
+<!-- ========================================= -->
+<!-- UNIDAD 2: ESTRUCTURA Y FUNCIONAMIENTO CPU -->
+<!-- ========================================= -->
+
+<section id="unidad2" class="seccion">
+
+    <h2>🧠 Unidad 2. Estructura y funcionamiento de la Unidad Central de Procesamiento</h2>
+
+    <p>
+        La Unidad Central de Procesamiento (CPU) es el componente encargado
+        de interpretar y ejecutar las instrucciones de los programas.
+        Coordina las operaciones de la computadora y permite procesar
+        información mediante sus diferentes unidades internas.
+    </p>
+
+    <!-- 2.1 -->
+
+    <h2>⚙️ 2.1 Organización del procesador</h2>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">🎮</span>
+            <h3>Unidad de Control (UC)</h3>
+            <p>
+                Dirige y coordina las actividades del procesador.
+                Interpreta las instrucciones y genera señales para
+                controlar los demás componentes.
+            </p>
+            <h4>Funciones</h4>
+            <ul>
+                <li>Controlar la ejecución de instrucciones.</li>
+                <li>Coordinar las operaciones internas.</li>
+                <li>Controlar el flujo de datos.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">➕</span>
+            <h3>Unidad Aritmética Lógica (ALU)</h3>
+            <p>
+                Realiza operaciones matemáticas y lógicas necesarias
+                para procesar los datos.
+            </p>
+            <h4>Operaciones</h4>
+            <ul>
+                <li>Sumas y restas.</li>
+                <li>Multiplicaciones y divisiones.</li>
+                <li>Comparaciones.</li>
+                <li>Operaciones AND, OR y NOT.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">📋</span>
+            <h3>Registros internos</h3>
+            <p>
+                Son pequeñas unidades de almacenamiento de alta velocidad
+                que se encuentran dentro del procesador.
+            </p>
+            <h4>Función</h4>
+            <p>
+                Guardan temporalmente datos, instrucciones, direcciones
+                y resultados.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🚌</span>
+            <h3>Buses internos</h3>
+            <p>
+                Permiten la comunicación entre los diferentes componentes
+                internos del procesador.
+            </p>
+            <h4>Función</h4>
+            <p>
+                Transportan datos y señales necesarias para realizar
+                las operaciones.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 2.2 -->
+
+<section class="seccion fondo">
+
+    <h2>📋 2.2 Estructura de registros</h2>
+
+    <p>
+        Los registros son espacios de almacenamiento muy rápidos ubicados
+        dentro de la CPU. Se utilizan para guardar temporalmente la
+        información que necesita el procesador durante la ejecución
+        de instrucciones.
+    </p>
+
+    <div class="tarjetas">
+
+        <!-- 2.2.1 -->
+
+        <div class="tarjeta">
+            <span class="icono">👤</span>
+            <h3>2.2.1 Registros visibles para el usuario</h3>
+
+            <p>
+                Son registros que pueden ser utilizados directamente
+                por las instrucciones de los programas. Permiten guardar
+                datos y direcciones que se necesitan durante el procesamiento.
+            </p>
+
+            <h4>Tipos principales</h4>
+            <ul>
+                <li><strong>Registros de datos:</strong> almacenan valores numéricos.</li>
+                <li><strong>Registros de direcciones:</strong> guardan ubicaciones de memoria.</li>
+                <li><strong>Registros de propósito general:</strong> sirven para diferentes operaciones.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                En procesadores x86-64 se encuentran registros como
+                RAX, RBX y RCX.
+            </p>
+        </div>
+
+        <!-- 2.2.2 -->
+
+        <div class="tarjeta">
+            <span class="icono">🔐</span>
+            <h3>2.2.2 Registros de control y de estados</h3>
+
+            <p>
+                Son registros que permiten controlar el funcionamiento
+                del procesador y conocer el resultado de las operaciones.
+            </p>
+
+            <h4>Principales registros</h4>
+            <ul>
+                <li><strong>PC:</strong> contiene la dirección de la siguiente instrucción.</li>
+                <li><strong>IR:</strong> almacena la instrucción que se está procesando.</li>
+                <li><strong>Registro de estado:</strong> guarda indicadores de las operaciones.</li>
+                <li><strong>Registros de control:</strong> permiten configurar funciones del procesador.</li>
+            </ul>
+        </div>
+
+        <!-- 2.2.3 -->
+
+        <div class="tarjeta">
+            <span class="icono">💻</span>
+            <h3>2.2.3 Ejemplos de registros de CPU reales</h3>
+
+            <p>
+                Los procesadores reales utilizan diferentes registros
+                dependiendo de su arquitectura.
+            </p>
+
+            <h4>Ejemplos de x86-64</h4>
+            <ul>
+                <li><strong>RAX:</strong> registro de propósito general.</li>
+                <li><strong>RBX:</strong> almacena datos temporales.</li>
+                <li><strong>RCX:</strong> puede utilizarse como contador.</li>
+                <li><strong>RSP:</strong> apunta a la posición actual de la pila.</li>
+                <li><strong>RIP:</strong> contiene la dirección de la siguiente instrucción.</li>
+                <li><strong>RFLAGS:</strong> contiene indicadores de estado.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 2.3 -->
+
+<section class="seccion">
+
+    <h2>🔄 2.3 El ciclo de instrucción</h2>
+
+    <p>
+        Es el proceso que realiza el procesador para obtener, interpretar
+        y ejecutar las instrucciones de un programa. Se repite continuamente
+        mientras la computadora está trabajando.
+    </p>
+
+    <div class="tarjetas">
+
+        <!-- 2.3.1 -->
+
+        <div class="tarjeta">
+            <span class="icono">📥</span>
+            <h3>2.3.1 Ciclo Fetch-Decode-Execute</h3>
+
+            <p>
+                Es el ciclo básico mediante el cual el procesador
+                ejecuta las instrucciones de un programa.
+            </p>
+
+            <h4>Etapas principales</h4>
+            <ul>
+                <li><strong>Fetch (Buscar):</strong> obtiene la instrucción desde la memoria.</li>
+                <li><strong>Decode (Decodificar):</strong> interpreta qué operación debe realizarse.</li>
+                <li><strong>Execute (Ejecutar):</strong> realiza la operación y obtiene el resultado.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Para realizar una suma de 5 + 3, el procesador obtiene
+                la instrucción, la interpreta y utiliza la ALU para
+                realizar la operación.
+            </p>
+        </div>
+
+        <!-- 2.3.2 -->
+
+        <div class="tarjeta">
+            <span class="icono">🏃</span>
+            <h3>2.3.2 Segmentación de instrucciones</h3>
+
+            <p>
+                También conocida como Pipeline. Consiste en dividir
+                la ejecución de instrucciones en diferentes etapas
+                para trabajar con varias instrucciones simultáneamente,
+                cada una en una etapa diferente.
+            </p>
+
+            <h4>Etapas comunes</h4>
+            <ul>
+                <li><strong>IF:</strong> búsqueda de instrucciones.</li>
+                <li><strong>ID:</strong> decodificación.</li>
+                <li><strong>EX:</strong> ejecución.</li>
+                <li><strong>MEM:</strong> acceso a memoria.</li>
+                <li><strong>WB:</strong> escritura del resultado.</li>
+            </ul>
+
+            <h4>Ventajas</h4>
+            <ul>
+                <li>Mejora el rendimiento.</li>
+                <li>Aumenta la cantidad de instrucciones procesadas.</li>
+                <li>Aprovecha mejor los recursos del procesador.</li>
+            </ul>
+        </div>
+
+        <!-- 2.3.3 -->
+
+        <div class="tarjeta">
+            <span class="icono">📚</span>
+            <h3>2.3.3 Conjunto de instrucciones: características y funciones</h3>
+
+            <p>
+                El conjunto de instrucciones, conocido como ISA
+                (Instruction Set Architecture), define las operaciones
+                que puede realizar un procesador y cómo los programas
+                se comunican con él.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Define las instrucciones disponibles.</li>
+                <li>Establece los tipos de datos.</li>
+                <li>Determina los modos de direccionamiento.</li>
+                <li>Define los registros accesibles.</li>
+            </ul>
+
+            <h4>Ejemplos de instrucciones</h4>
+            <ul>
+                <li><strong>MOV:</strong> mueve datos.</li>
+                <li><strong>ADD:</strong> realiza sumas.</li>
+                <li><strong>SUB:</strong> realiza restas.</li>
+                <li><strong>JMP:</strong> realiza saltos.</li>
+                <li><strong>CMP:</strong> compara valores.</li>
+            </ul>
+        </div>
+
+        <!-- 2.3.4 -->
+
+        <div class="tarjeta">
+            <span class="icono">📍</span>
+            <h3>2.3.4 Modos de direccionamiento</h3>
+
+            <p>
+                Son las formas en que una instrucción indica dónde
+                se encuentran los datos que necesita utilizar el procesador.
+            </p>
+
+            <h4>Tipos principales</h4>
+            <ul>
+                <li><strong>Inmediato:</strong> el valor está dentro de la instrucción.</li>
+                <li><strong>Directo:</strong> la instrucción indica la dirección del dato.</li>
+                <li><strong>Indirecto:</strong> se utiliza una dirección que contiene la ubicación del dato.</li>
+                <li><strong>Por registro:</strong> el dato está almacenado en un registro.</li>
+                <li><strong>Indexado:</strong> utiliza un registro y un desplazamiento para calcular una dirección.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 2.4 -->
+
+<section class="seccion fondo">
+
+    <h2>💻 2.4 Casos de estudio de CPU reales</h2>
+
+    <p>
+        Los procesadores actuales utilizan diferentes tecnologías
+        y arquitecturas para realizar operaciones. Entre los fabricantes
+        más conocidos se encuentran Intel, AMD y los desarrolladores
+        de procesadores basados en ARM.
+    </p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">🔵</span>
+            <h3>Procesadores Intel</h3>
+
+            <p>
+                Intel desarrolla procesadores utilizados en computadoras
+                personales, laptops y servidores.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Arquitectura x86-64 en sus modelos actuales.</li>
+                <li>Procesadores con múltiples núcleos.</li>
+                <li>Memoria caché integrada.</li>
+                <li>Tecnologías de ejecución de instrucciones.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>Intel Core i5.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🔴</span>
+            <h3>Procesadores AMD</h3>
+
+            <p>
+                AMD fabrica procesadores para computadoras personales,
+                estaciones de trabajo y servidores.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Arquitectura x86-64.</li>
+                <li>Múltiples núcleos e hilos.</li>
+                <li>Memoria caché.</li>
+                <li>Tecnologías para mejorar el rendimiento.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>AMD Ryzen 5.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🟢</span>
+            <h3>Procesadores ARM</h3>
+
+            <p>
+                ARM desarrolla arquitecturas utilizadas en teléfonos,
+                tabletas, computadoras y sistemas integrados.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Arquitectura basada en instrucciones ARM.</li>
+                <li>Enfoque en eficiencia energética.</li>
+                <li>Uso en dispositivos móviles.</li>
+                <li>Implementaciones con varios núcleos.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>Procesadores Apple de la familia M.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================== -->
+<!-- UNIDAD 3: ARQUITECTURA DE COMPUTADORAS -->
+<!-- ===================================== -->
+
+<section id="unidad3" class="seccion">
+
+    <h2>🖥️ Unidad 3. Arquitectura de computadoras</h2>
+
+    <p>
+        La arquitectura de computadoras comprende la organización
+        de los componentes que permiten que un sistema funcione.
+        En esta unidad se estudian los circuitos y controladores
+        que forman parte de la placa base, sus aplicaciones y los
+        ambientes en los que se utilizan las computadoras.
+    </p>
+
+
+    <!-- 3.1 -->
+
+    <h2>🔧 3.1 Chip Set</h2>
+
+    <p>
+        El Chip Set es el conjunto de circuitos integrados de la
+        tarjeta madre que permite controlar y coordinar la comunicación
+        entre el procesador, la memoria y los dispositivos de entrada
+        y salida. Su organización depende de la generación y diseño
+        de la plataforma.
+    </p>
+
+    <div class="tarjetas">
+
+        <!-- 3.1.1 -->
+
+        <div class="tarjeta">
+            <span class="icono">🧠</span>
+            <h3>3.1.1 Unidad central de procesamiento (CPU)</h3>
+
+            <p>
+                Es el componente encargado de interpretar y ejecutar
+                instrucciones. Trabaja en conjunto con el Chip Set
+                y los demás elementos de la computadora.
+            </p>
+
+            <h4>Funciones</h4>
+            <ul>
+                <li>Procesar datos.</li>
+                <li>Ejecutar instrucciones.</li>
+                <li>Realizar operaciones lógicas y matemáticas.</li>
+                <li>Coordinar las actividades del sistema.</li>
+            </ul>
+        </div>
+
+        <!-- 3.1.2 -->
+
+        <div class="tarjeta">
+            <span class="icono">🚌</span>
+            <h3>3.1.2 Controlador de Bus</h3>
+
+            <p>
+                Es el circuito o conjunto de funciones encargado
+                de administrar la comunicación entre los componentes
+                de una computadora mediante los buses.
+            </p>
+
+            <h4>Funciones</h4>
+            <ul>
+                <li>Controlar la transferencia de datos.</li>
+                <li>Coordinar las señales de comunicación.</li>
+                <li>Permitir la conexión entre dispositivos.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Comunicación entre el procesador, la memoria y los
+                dispositivos conectados a la tarjeta madre.
+            </p>
+        </div>
+
+        <!-- 3.1.3 -->
+
+        <div class="tarjeta">
+            <span class="icono">🔌</span>
+            <h3>3.1.3 Puertas de Entrada y Salida (E/S)</h3>
+
+            <p>
+                Son interfaces que permiten conectar dispositivos
+                externos con la computadora para recibir o enviar
+                información.
+            </p>
+
+            <h4>Tipos y ejemplos</h4>
+            <ul>
+                <li><strong>USB:</strong> conexión de periféricos.</li>
+                <li><strong>HDMI:</strong> transmisión de audio y video.</li>
+                <li><strong>Ethernet:</strong> conexión de red.</li>
+                <li><strong>Audio:</strong> entrada y salida de sonido.</li>
+            </ul>
+        </div>
+
+        <!-- 3.1.4 -->
+
+        <div class="tarjeta">
+            <span class="icono">⚡</span>
+            <h3>3.1.4 Controlador de Interrupciones</h3>
+
+            <p>
+                Es el encargado de administrar las solicitudes de
+                interrupción que realizan los dispositivos y
+                comunicarlas al procesador.
+            </p>
+
+            <h4>Funciones</h4>
+            <ul>
+                <li>Recibir solicitudes de interrupción.</li>
+                <li>Administrar prioridades.</li>
+                <li>Coordinar la atención de eventos.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Cuando se presiona una tecla, el teclado genera
+                una solicitud para que el procesador atienda el evento.
+            </p>
+        </div>
+
+        <!-- 3.1.5 -->
+
+        <div class="tarjeta">
+            <span class="icono">🚀</span>
+            <h3>3.1.5 Controlador de acceso directo a memoria (DMA)</h3>
+
+            <p>
+                El DMA permite transferir datos entre dispositivos
+                y memoria principal sin que el procesador tenga que
+                controlar cada movimiento de información.
+            </p>
+
+            <h4>Ventajas</h4>
+            <ul>
+                <li>Reduce el trabajo de la CPU.</li>
+                <li>Facilita transferencias de datos.</li>
+                <li>Mejora el rendimiento en operaciones de E/S.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Transferencia de información desde un dispositivo
+                de almacenamiento hacia la memoria RAM.
+            </p>
+        </div>
+
+        <!-- 3.1.6 -->
+
+        <div class="tarjeta">
+            <span class="icono">⏱️</span>
+            <h3>3.1.6 Circuitos de temporización</h3>
+
+            <p>
+                Son circuitos que generan señales de tiempo para
+                coordinar las operaciones de los diferentes componentes
+                de la computadora.
+            </p>
+
+            <h4>Funciones</h4>
+            <ul>
+                <li>Sincronizar las operaciones.</li>
+                <li>Establecer intervalos de tiempo.</li>
+                <li>Coordinar la comunicación entre circuitos.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                El reloj del sistema genera pulsos que ayudan a
+                sincronizar las actividades del procesador.
+            </p>
+        </div>
+
+        <!-- 3.1.7 -->
+
+        <div class="tarjeta">
+            <span class="icono">🎛️</span>
+            <h3>3.1.7 Circuitos de Control</h3>
+
+            <p>
+                Son circuitos que generan y administran señales
+                necesarias para dirigir las operaciones de los
+                diferentes componentes del sistema.
+            </p>
+
+            <h4>Funciones</h4>
+            <ul>
+                <li>Coordinar las operaciones.</li>
+                <li>Controlar la transferencia de información.</li>
+                <li>Activar o desactivar componentes.</li>
+                <li>Organizar las señales de control.</li>
+            </ul>
+        </div>
+
+        <!-- 3.1.8 -->
+
+        <div class="tarjeta">
+            <span class="icono">🖥️</span>
+            <h3>3.1.8 Controles de Video</h3>
+
+            <p>
+                Son los componentes y circuitos encargados de
+                administrar la generación y salida de imágenes
+                hacia un monitor o pantalla.
+            </p>
+
+            <h4>Funciones</h4>
+            <ul>
+                <li>Procesar información gráfica.</li>
+                <li>Controlar la resolución de pantalla.</li>
+                <li>Enviar señales de video.</li>
+                <li>Coordinar la comunicación con el monitor.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Una tarjeta gráfica dedicada o los gráficos
+                integrados de un procesador.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 3.2 -->
+
+<section class="seccion fondo">
+
+    <h2>💡 3.2 Aplicaciones</h2>
+
+    <p>
+        Las computadoras se utilizan en diferentes actividades
+        para procesar información, almacenar datos, controlar
+        dispositivos y facilitar el trabajo de las personas.
+    </p>
+
+    <div class="tarjetas">
+
+        <!-- 3.2.1 -->
+
+        <div class="tarjeta">
+            <span class="icono">⌨️</span>
+            <h3>3.2.1 Entrada / Salida</h3>
+
+            <p>
+                La entrada y salida permite que una computadora
+                reciba información del exterior y entregue resultados
+                al usuario o a otros dispositivos.
+            </p>
+
+            <h4>Dispositivos de entrada</h4>
+            <ul>
+                <li>Teclado.</li>
+                <li>Mouse.</li>
+                <li>Micrófono.</li>
+                <li>Escáner.</li>
+            </ul>
+
+            <h4>Dispositivos de salida</h4>
+            <ul>
+                <li>Monitor.</li>
+                <li>Impresora.</li>
+                <li>Bocinas.</li>
+                <li>Proyector.</li>
+            </ul>
+        </div>
+
+        <!-- 3.2.2 -->
+
+        <div class="tarjeta">
+            <span class="icono">💾</span>
+            <h3>3.2.2 Almacenamiento</h3>
+
+            <p>
+                El almacenamiento permite conservar información,
+                archivos y programas para utilizarlos posteriormente.
+                Puede ser temporal o permanente.
+            </p>
+
+            <h4>Tipos de almacenamiento</h4>
+            <ul>
+                <li><strong>HDD:</strong> utiliza discos magnéticos.</li>
+                <li><strong>SSD:</strong> almacena información mediante memoria flash.</li>
+                <li><strong>USB:</strong> permite transportar archivos.</li>
+                <li><strong>Memoria óptica:</strong> utiliza discos como CD y DVD.</li>
+            </ul>
+
+            <h4>Importancia</h4>
+            <p>
+                Permite guardar documentos, aplicaciones, fotografías,
+                videos y sistemas operativos.
+            </p>
+        </div>
+
+        <!-- 3.2.3 -->
+
+        <div class="tarjeta">
+            <span class="icono">🔋</span>
+            <h3>3.2.3 Fuentes de Alimentación</h3>
+
+            <p>
+                Son dispositivos que suministran energía eléctrica
+                a los componentes internos de una computadora.
+                Transforman la corriente de entrada en los voltajes
+                necesarios para el funcionamiento del equipo.
+            </p>
+
+            <h4>Funciones</h4>
+            <ul>
+                <li>Convertir corriente alterna en corriente continua.</li>
+                <li>Proporcionar diferentes voltajes.</li>
+                <li>Distribuir energía a los componentes.</li>
+                <li>Proteger el equipo ante determinadas variaciones eléctricas.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Una fuente de alimentación ATX utilizada en computadoras
+                de escritorio.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 3.3 -->
+
+<section class="seccion">
+
+    <h2>🌐 3.3 Ambientes de Servicio</h2>
+
+    <p>
+        Los ambientes de servicio son los diferentes entornos en los
+        que se utilizan los sistemas informáticos para realizar
+        actividades, administrar recursos y facilitar procesos.
+    </p>
+
+    <div class="tarjetas">
+
+        <!-- 3.3.1 -->
+
+        <div class="tarjeta">
+            <span class="icono">🏢</span>
+            <h3>3.3.1 Negocios</h3>
+
+            <p>
+                En los negocios, las computadoras permiten administrar
+                información, organizar actividades y mejorar la atención
+                a los clientes.
+            </p>
+
+            <h4>Aplicaciones</h4>
+            <ul>
+                <li>Control de inventarios.</li>
+                <li>Administración de empleados.</li>
+                <li>Facturación y contabilidad.</li>
+                <li>Gestión de clientes.</li>
+                <li>Comunicación empresarial.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Un sistema de punto de venta que registra productos,
+                precios y ventas de una tienda.
+            </p>
+        </div>
+
+        <!-- 3.3.2 -->
+
+        <div class="tarjeta">
+            <span class="icono">🏭</span>
+            <h3>3.3.2 Industria</h3>
+
+            <p>
+                En la industria, los sistemas informáticos ayudan
+                a controlar máquinas, supervisar procesos de producción
+                y automatizar actividades.
+            </p>
+
+            <h4>Aplicaciones</h4>
+            <ul>
+                <li>Automatización de procesos.</li>
+                <li>Control de maquinaria.</li>
+                <li>Monitoreo de producción.</li>
+                <li>Robótica industrial.</li>
+                <li>Control de calidad.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Una fábrica que utiliza computadoras para controlar
+                robots encargados de ensamblar productos.
+            </p>
+        </div>
+
+        <!-- 3.3.3 -->
+
+        <div class="tarjeta">
+            <span class="icono">🛒</span>
+            <h3>3.3.3 Comercio electrónico</h3>
+
+            <p>
+                Es la compra y venta de productos o servicios
+                mediante plataformas digitales e Internet.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Compras desde cualquier lugar.</li>
+                <li>Pagos electrónicos.</li>
+                <li>Catálogos digitales.</li>
+                <li>Administración de pedidos.</li>
+                <li>Seguimiento de envíos.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Una tienda en línea que permite seleccionar productos,
+                realizar pagos y recibir pedidos a domicilio.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================== -->
+<!-- UNIDAD 4: PROCESAMIENTO PARALELO -->
+<!-- ===================================== -->
+
+<section id="unidad4" class="seccion fondo">
+
+    <h2>⚡ Unidad 4. Procesamiento Paralelo</h2>
+
+    <p>
+        El procesamiento paralelo consiste en realizar varias operaciones
+        o partes de una tarea al mismo tiempo, utilizando diferentes
+        procesadores o unidades de procesamiento. Su objetivo es mejorar
+        el rendimiento y reducir el tiempo necesario para resolver
+        problemas computacionales.
+    </p>
+
+
+    <!-- 4.1 -->
+
+    <h2>🔄 4.1 Aspectos básicos de la computación paralela</h2>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">⚡</span>
+            <h3>¿Qué es la computación paralela?</h3>
+
+            <p>
+                Es una técnica de procesamiento en la que una tarea
+                se divide en varias partes que pueden ejecutarse
+                simultáneamente utilizando más de una unidad de
+                procesamiento.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Divide tareas en partes más pequeñas.</li>
+                <li>Utiliza varios procesadores o núcleos.</li>
+                <li>Permite ejecutar operaciones simultáneamente.</li>
+                <li>Busca mejorar el rendimiento.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🎯</span>
+            <h3>Objetivos del procesamiento paralelo</h3>
+
+            <p>
+                Su finalidad es aprovechar los recursos disponibles
+                para realizar cálculos y tareas en menor tiempo.
+            </p>
+
+            <h4>Beneficios</h4>
+            <ul>
+                <li>Reducir tiempos de ejecución.</li>
+                <li>Resolver problemas complejos.</li>
+                <li>Aprovechar múltiples núcleos.</li>
+                <li>Mejorar la capacidad de procesamiento.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🖥️</span>
+            <h3>Ejemplo de computación paralela</h3>
+
+            <p>
+                Al procesar una gran cantidad de imágenes, una tarea
+                puede dividirse entre varios núcleos del procesador
+                para trabajar simultáneamente.
+            </p>
+
+            <h4>Resultado</h4>
+            <p>
+                Cada núcleo procesa una parte del trabajo y los
+                resultados se reúnen al finalizar.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- 4.2 -->
+
+    <h2>🧩 4.2 Tipos de computación paralela</h2>
+
+    <p>
+        La computación paralela puede organizarse de distintas maneras
+        dependiendo de cómo se distribuyen las instrucciones, los datos
+        y las tareas entre los procesadores.
+    </p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">📊</span>
+            <h3>Paralelismo de datos</h3>
+
+            <p>
+                Consiste en aplicar la misma operación a diferentes
+                conjuntos de datos al mismo tiempo.
+            </p>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Procesar miles de elementos de una matriz utilizando
+                varios núcleos.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">⚙️</span>
+            <h3>Paralelismo de tareas</h3>
+
+            <p>
+                Consiste en ejecutar diferentes tareas o instrucciones
+                simultáneamente utilizando varias unidades de procesamiento.
+            </p>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Un programa realiza cálculos mientras otro proceso
+                guarda información.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🧠</span>
+            <h3>Paralelismo a nivel de instrucciones</h3>
+
+            <p>
+                Permite que el procesador ejecute varias instrucciones
+                al mismo tiempo o se encuentre trabajando en diferentes
+                etapas de ellas.
+            </p>
+
+            <h4>Ejemplo</h4>
+            <p>
+                La ejecución de instrucciones mediante segmentación
+                o unidades funcionales múltiples.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- 4.2.1 -->
+
+    <h2>📚 4.2.1 Clasificación</h2>
+
+    <p>
+        Una clasificación conocida de las arquitecturas de computadoras
+        es la propuesta por Flynn. Se basa en la cantidad de flujos
+        de instrucciones y de datos que maneja un sistema.
+    </p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">1️⃣</span>
+            <h3>SISD</h3>
+            <p><strong>Single Instruction, Single Data.</strong></p>
+            <p>
+                Una sola instrucción procesa un único flujo de datos.
+                Es el modelo tradicional de procesamiento secuencial.
+            </p>
+            <h4>Ejemplo</h4>
+            <p>Un procesador convencional de un solo flujo de instrucciones.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🔀</span>
+            <h3>SIMD</h3>
+            <p><strong>Single Instruction, Multiple Data.</strong></p>
+            <p>
+                Una misma instrucción se aplica a múltiples datos
+                al mismo tiempo.
+            </p>
+            <h4>Ejemplo</h4>
+            <p>Procesamiento vectorial y operaciones gráficas.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🔄</span>
+            <h3>MISD</h3>
+            <p><strong>Multiple Instruction, Single Data.</strong></p>
+            <p>
+                Varias instrucciones trabajan sobre un mismo flujo
+                de datos. Es una organización poco común.
+            </p>
+            <h4>Ejemplo</h4>
+            <p>Algunos sistemas especializados de procesamiento redundante.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🖥️</span>
+            <h3>MIMD</h3>
+            <p><strong>Multiple Instruction, Multiple Data.</strong></p>
+            <p>
+                Varios procesadores ejecutan diferentes instrucciones
+                sobre diferentes datos.
+            </p>
+            <h4>Ejemplo</h4>
+            <p>Servidores con varios procesadores o núcleos.</p>
+        </div>
+
+    </div>
+
+
+    <!-- 4.2.2 -->
+
+    <h2>🖥️ 4.2.2 Arquitectura de computadores secuenciales</h2>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">➡️</span>
+            <h3>Procesamiento secuencial</h3>
+
+            <p>
+                Es una forma de procesamiento donde las instrucciones
+                se ejecutan siguiendo una secuencia determinada,
+                generalmente una después de otra.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Las instrucciones siguen un orden.</li>
+                <li>Se ejecuta una secuencia de operaciones.</li>
+                <li>Utiliza un flujo de instrucciones.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">⚙️</span>
+            <h3>Arquitectura secuencial</h3>
+
+            <p>
+                Organiza los componentes para ejecutar instrucciones
+                de acuerdo con el flujo establecido por un programa.
+            </p>
+
+            <h4>Componentes</h4>
+            <ul>
+                <li>Unidad Central de Procesamiento.</li>
+                <li>Unidad de Control.</li>
+                <li>Unidad Aritmética Lógica.</li>
+                <li>Memoria principal.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">📌</span>
+            <h3>Diferencia con el procesamiento paralelo</h3>
+
+            <p>
+                En el procesamiento secuencial las operaciones siguen
+                una secuencia, mientras que en el paralelo diferentes
+                partes de una tarea pueden ejecutarse simultáneamente.
+            </p>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Resolver una suma después de otra frente a distribuir
+                diferentes sumas entre varios procesadores.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- 4.2.3 -->
+
+    <h2>💾 4.2.3 Organización de direcciones de memoria</h2>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">📦</span>
+            <h3>Direcciones de memoria</h3>
+
+            <p>
+                Son identificadores que permiten localizar los datos
+                almacenados en la memoria de una computadora.
+            </p>
+
+            <h4>Función</h4>
+            <p>
+                Permiten que el procesador encuentre y acceda a la
+                información que necesita.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🔗</span>
+            <h3>Memoria compartida</h3>
+
+            <p>
+                En esta organización varios procesadores pueden acceder
+                a un mismo espacio de memoria.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Comparten información.</li>
+                <li>Utilizan un espacio común de direcciones.</li>
+                <li>Necesitan mecanismos de sincronización.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🗂️</span>
+            <h3>Memoria distribuida</h3>
+
+            <p>
+                Cada procesador o nodo cuenta con su propia memoria.
+                Para compartir información se utilizan mecanismos
+                de comunicación entre los nodos.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Cada nodo administra su memoria.</li>
+                <li>La comunicación se realiza mediante mensajes.</li>
+                <li>Permite construir sistemas de gran tamaño.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 4.3 -->
+
+<section class="seccion">
+
+    <h2>🧠 4.3 Sistema de memoria compartida (multiprocesadores)</h2>
+
+    <p>
+        Un sistema de memoria compartida utiliza varios procesadores
+        que pueden acceder a un espacio común de memoria. Los procesadores
+        comparten información y trabajan sobre los mismos recursos,
+        por lo que necesitan mecanismos para coordinar el acceso a los datos.
+    </p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">🤝</span>
+            <h3>Multiprocesadores</h3>
+
+            <p>
+                Son sistemas que cuentan con dos o más procesadores
+                que trabajan dentro de una misma computadora y
+                comparten determinados recursos.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Utilizan memoria compartida.</li>
+                <li>Permiten ejecutar varias tareas.</li>
+                <li>Comparten recursos del sistema.</li>
+                <li>Requieren sincronización.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🔒</span>
+            <h3>Sincronización</h3>
+
+            <p>
+                Es el mecanismo que permite coordinar las actividades
+                de diferentes procesadores cuando utilizan recursos
+                compartidos.
+            </p>
+
+            <h4>Importancia</h4>
+            <p>
+                Evita conflictos cuando varios procesadores intentan
+                acceder o modificar la misma información.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- 4.3.1 -->
+
+    <h2>🔀 4.3.1 Redes de interconexión dinámica (indirecta)</h2>
+
+    <p>
+        Son estructuras que permiten conectar procesadores y módulos
+        de memoria mediante dispositivos de conmutación. La conexión
+        puede cambiar dependiendo de las necesidades de comunicación
+        del sistema.
+    </p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">🕸️</span>
+            <h3>Redes de interconexión dinámica</h3>
+
+            <p>
+                Utilizan elementos de conexión que permiten establecer
+                diferentes rutas entre los procesadores y la memoria.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Permiten cambiar las conexiones.</li>
+                <li>Facilitan la comunicación entre componentes.</li>
+                <li>Utilizan elementos de conmutación.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🛣️</span>
+            <h3>Medio compartido</h3>
+
+            <p>
+                Los diferentes procesadores utilizan un medio de
+                comunicación común para acceder a los recursos.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Los componentes comparten un canal.</li>
+                <li>La comunicación puede necesitar arbitraje.</li>
+                <li>Es una estructura sencilla de interconexión.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>Un bus compartido entre procesadores y memoria.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🔀</span>
+            <h3>Conmutados</h3>
+
+            <p>
+                Utilizan dispositivos de conmutación para establecer
+                rutas de comunicación entre diferentes componentes
+                del sistema.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Permiten establecer diferentes conexiones.</li>
+                <li>Pueden ofrecer varias rutas de comunicación.</li>
+                <li>Facilitan la conexión entre procesadores y memoria.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>Redes de conmutadores o crossbar.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 4.4 -->
+
+<section class="seccion fondo">
+
+    <h2>🌐 4.4 Sistema de memoria distribuida</h2>
+
+    <p>
+        Un sistema de memoria distribuida está formado por varios
+        procesadores o computadoras que cuentan con su propia memoria.
+        Cada nodo trabaja de manera independiente y se comunica con
+        los demás mediante una red de interconexión.
+    </p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">🖥️</span>
+            <h3>Multicomputadores</h3>
+
+            <p>
+                Son sistemas formados por varias computadoras o nodos
+                conectados mediante una red. Cada uno cuenta con
+                su propio procesador y memoria local.
+            </p>
+
+            <h4>Características</h4>
+            <ul>
+                <li>Cada nodo tiene memoria independiente.</li>
+                <li>Se comunican mediante mensajes.</li>
+                <li>Pueden trabajar en una misma tarea.</li>
+                <li>Permiten ampliar la capacidad del sistema.</li>
+            </ul>
+
+            <h4>Ejemplo</h4>
+            <p>
+                Un clúster formado por varios servidores que trabajan
+                conjuntamente.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">📨</span>
+            <h3>Comunicación entre nodos</h3>
+
+            <p>
+                Los nodos intercambian información mediante mensajes
+                que se envían a través de la red de interconexión.
+            </p>
+
+            <h4>Funciones</h4>
+            <ul>
+                <li>Enviar información.</li>
+                <li>Recibir resultados.</li>
+                <li>Coordinar tareas.</li>
+                <li>Compartir datos necesarios para el procesamiento.</li>
+            </ul>
+        </div>
+
+    </div>
+
+
+    <!-- 4.4.1 -->
+
+    <h2>🔗 4.4.1 Redes de interconexión estáticas</h2>
+
+    <p>
+        Son redes en las que las conexiones físicas entre los nodos
+        se establecen de manera fija. Los procesadores se comunican
+        utilizando enlaces que permanecen establecidos durante
+        el funcionamiento del sistema.
+    </p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">🔗</span>
+            <h3>Características</h3>
+
+            <ul>
+                <li>Utilizan conexiones físicas establecidas.</li>
+                <li>Permiten la comunicación entre nodos.</li>
+                <li>Su organización depende de la topología.</li>
+                <li>Se utilizan en sistemas distribuidos.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🔵</span>
+            <h3>Topología en anillo</h3>
+
+            <p>
+                Los nodos se conectan formando un circuito cerrado.
+                Cada nodo se comunica con los nodos vecinos.
+            </p>
+
+            <h4>Característica</h4>
+            <p>
+                La información puede recorrer el anillo hasta
+                llegar al nodo de destino.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">⭐</span>
+            <h3>Topología en estrella</h3>
+
+            <p>
+                Los nodos se conectan a un punto central que
+                permite organizar la comunicación.
+            </p>
+
+            <h4>Característica</h4>
+            <p>
+                La comunicación entre los nodos pasa por el
+                dispositivo central.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🕸️</span>
+            <h3>Topología de malla</h3>
+
+            <p>
+                Los nodos se conectan mediante varios enlaces,
+                permitiendo diferentes caminos para transmitir
+                información.
+            </p>
+
+            <h4>Ventaja</h4>
+            <p>
+                Puede ofrecer rutas alternativas cuando un enlace
+                presenta problemas.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">📐</span>
+            <h3>Topología de árbol</h3>
+
+            <p>
+                Organiza los nodos en una estructura jerárquica
+                con diferentes niveles de conexión.
+            </p>
+
+            <h4>Característica</h4>
+            <p>
+                Permite organizar sistemas con múltiples nodos
+                de manera estructurada.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 4.5 -->
+
+<section class="seccion">
+
+    <h2>📖 4.5 Casos para estudios</h2>
+
+    <p>
+        El procesamiento paralelo y los sistemas de memoria compartida
+        o distribuida se utilizan en diferentes áreas que necesitan
+        una gran capacidad de procesamiento. A continuación se presentan
+        algunos ejemplos de aplicación.
+    </p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <span class="icono">🌦️</span>
+            <h3>Predicción del clima</h3>
+
+            <p>
+                Las computadoras realizan grandes cantidades de cálculos
+                para analizar datos meteorológicos y estimar las
+                condiciones del clima.
+            </p>
+
+            <h4>Uso del procesamiento paralelo</h4>
+            <ul>
+                <li>Dividir cálculos entre procesadores.</li>
+                <li>Analizar diferentes regiones.</li>
+                <li>Procesar grandes cantidades de información.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🚀</span>
+            <h3>Investigación científica</h3>
+
+            <p>
+                Los sistemas paralelos ayudan a realizar simulaciones
+                y cálculos complejos utilizados en diferentes
+                investigaciones.
+            </p>
+
+            <h4>Aplicaciones</h4>
+            <ul>
+                <li>Simulaciones físicas.</li>
+                <li>Investigación espacial.</li>
+                <li>Análisis de datos.</li>
+                <li>Modelado científico.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🎮</span>
+            <h3>Videojuegos y gráficos</h3>
+
+            <p>
+                Los procesadores gráficos utilizan múltiples unidades
+                de procesamiento para generar imágenes y realizar
+                cálculos visuales.
+            </p>
+
+            <h4>Aplicaciones</h4>
+            <ul>
+                <li>Renderizado de imágenes.</li>
+                <li>Simulación de movimientos.</li>
+                <li>Procesamiento de efectos visuales.</li>
+                <li>Inteligencia artificial en videojuegos.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🏥</span>
+            <h3>Medicina</h3>
+
+            <p>
+                La computación paralela permite procesar imágenes
+                médicas y realizar análisis que requieren una gran
+                capacidad de cálculo.
+            </p>
+
+            <h4>Ejemplos</h4>
+            <ul>
+                <li>Procesamiento de tomografías.</li>
+                <li>Análisis de imágenes médicas.</li>
+                <li>Simulaciones de investigación.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">🏢</span>
+            <h3>Servidores y centros de datos</h3>
+
+            <p>
+                Utilizan varios procesadores y equipos conectados
+                para atender solicitudes y administrar grandes
+                cantidades de información.
+            </p>
+
+            <h4>Aplicaciones</h4>
+            <ul>
+                <li>Almacenamiento de información.</li>
+                <li>Servicios en la nube.</li>
+                <li>Administración de bases de datos.</li>
+                <li>Procesamiento de solicitudes.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- CONCLUSIÓN -->
+    <section class="seccion conclusion">
+
+        <h2>🎓 Conclusión</h2>
+
+        <p>
+            La arquitectura de computadoras permite comprender cómo se
+            organizan y trabajan los diferentes componentes de un sistema.
+            Los procesadores, memorias, buses y dispositivos de entrada y
+            salida trabajan conjuntamente para procesar información.
+            Conocer estos conceptos es fundamental para entender el
+            funcionamiento interno de las computadoras.
+        </p>
+
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>
+            © 2026 | Arquitectura de Computadoras | Mireles Valeria | 5to Semestre
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
